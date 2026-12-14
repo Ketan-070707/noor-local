@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Noor V4
+_sauvegarde*/
+install_log.txt

@@ -1,0 +1,19 @@
+{
+  "_note": "Prix en dollars US par million de tokens (entree, sortie, entree relue depuis le cache). Le 3e prix est facultatif : absent, le cache est compte a 50 % du prix d'entree (prudent). Source : https://developers.openai.com/api/docs/pricing (verifie le 9/12/2026) et fiches modeles OpenAI. Modifiables a la main. Un modele absent est compte au prix du plus cher de la table (prudence : le budget ne sous-estime jamais).",
+  "gpt-6.2-astra": [8.00, 40.00, 0.80],
+  "gpt-6.2-sol": [2.00, 10.00, 0.20],
+  "gpt-6.1-sol": [2.00, 10.00, 0.10],
+  "gpt-6-astra": [10.00, 50.00, 1.00],
+  "chat-latest": [5.00, 30.00],
+  "gpt-5.4-mini": [0.75, 4.50, 0.075],
+  "gpt-5.4-nano": [0.20, 1.25, 0.02],
+  "gpt-5-mini": [0.25, 2.00, 0.025],
+  "gpt-5-nano": [0.05, 0.40, 0.005],
+  "gpt-4o-mini": [0.15, 0.60, 0.075],
+  "gpt-4o": [2.50, 10.00, 1.25],
+  "gpt-4.1-nano": [0.10, 0.40, 0.025],
+  "gpt-4.1-mini": [0.40, 1.60, 0.10],
+  "gpt-4.1": [2.00, 8.00, 0.50],
+  "_tools_note": "Prix en dollars US PAR APPEL d'outil. web_search : 10 $ / 1000 appels. web_search_preview : 25 $ / 1000 pour les modeles qui ne raisonnent pas (pire cas retenu).",
+  "_tools": {"web_search": 0.010, "web_search_preview": 0.025}
+}
